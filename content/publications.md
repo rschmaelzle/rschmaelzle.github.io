@@ -57,8 +57,6 @@ Artificial Intelligence (AI) has enormous implications for communication because
 
 * Bartling, B., Cho, H. J., Du, Y., & **Schmälzle, R.** (2026). **Modeling synthetic audience reactions to narratives: A generative GSR model to predict autonomic alignment during film viewing.** *Manuscript submitted to Psychophysiology.* [[PREPRINT]](https://doi.org/10.64898/2026.04.13.716763)
 
-* **Schmälzle, R.**, Du, Y., Lim, S., & Bente, G. (2026). **The moment of capture: How the first seconds of a speaker's nonverbal and verbal performance shapes audience judgments.** *In press at Communication and Change.* [[PDF]](http://www.ralfschmaelzle.net/wp-content/papercite-data/pdf/schmaelzle2026nonverbalps.pdf) [[CODE]](https://github.com/nomcomm/nonverbal_ps) [[PREPRINT]](https://arxiv.org/abs/2602.23920)
-
 * **Schmälzle, R.** & Sondhi, M. (2026). **The one where the brains sync: Audience synchronization and laughter-associated modulation across six seasons of Friends.** *In press at Journal of Media Psychology.*
 
 ### 2026
@@ -67,11 +65,13 @@ Artificial Intelligence (AI) has enormous implications for communication because
 
 * Jeon, M., Lim, S., Lapinski, M. K., Spates, S. A., Bente, G., & **Schmälzle, R.** (2026). **Visual attention and retention effects of a design element in culturally targeted messages: Introducing the virtual billboard paradigm.** *Communication Quarterly, 74(2), 165–195.* [[PDF]](/papers/schmaelzle2026using.pdf) [[CODE]](https://github.com/nomcomm/vr_billboard_t) [[DOI]](https://doi.org/10.1080/01463373.2026.2629568)
 
-* Lim, S., Cho, H. J., Jeon, M., Cui, X., & **Schmälzle, R.** (2026). **Immersive media messages that catch the eye: Examining factors that elicit attention and replicating the link between attention and memory.** *Journal of Media Psychology. Advance online publication.* [[PDF]](http://www.ralfschmaelzle.net/wp-content/papercite-data/pdf/lim2024vrcity.pdf) [[CODE]](https://github.com/nomcomm/vr_city_driving) [[DOI]](https://doi.org/10.1027/1864-1105/a000525)
+* Lim, S., Cho, H. J., Jeon, M., Cui, X., & **Schmälzle, R.** (2026). **Immersive media messages that catch the eye: Examining factors that elicit attention and replicating the link between attention and memory.** *Journal of Media Psychology.* [[PDF]](http://www.ralfschmaelzle.net/wp-content/papercite-data/pdf/lim2024vrcity.pdf) [[CODE]](https://github.com/nomcomm/vr_city_driving) [[DOI]](https://doi.org/10.1027/1864-1105/a000525)
 
 * Lim, S., **Schmälzle, R.**, & Bente, G. (2026). **Examining speakers' subjective and bio-behavioral responses to audience-induced social-evaluative threat via immersive VR.** *Scientific Reports, 16(1), 7633.* [[PDF]](/papers/lim2026examining.pdf) [[CODE]](https://github.com/nomcomm/speaker_responses_audience) [[DOI]](https://doi.org/10.1038/s41598-026-38915-8)
 
 * **Schmälzle, R.**, Cho, H. J., & Turner, M. M. (2026). **The bio-functional audience: Shared physiological alignment to narrative media.** *Communication Research. Advance online publication.* [[DOI]](https://doi.org/10.1177/00936502261472026)
+
+* **Schmälzle, R.**, Du, Y., Lim, S., & Bente, G. (2026). **The moment of capture: How the first seconds of a speaker's nonverbal and verbal performance shape audience judgments.** *Communication and Change, 2(1), 23.* [[PDF]](http://www.ralfschmaelzle.net/wp-content/papercite-data/pdf/schmaelzle2026nonverbalps.pdf) [[CODE]](https://github.com/nomcomm/nonverbal_ps) [[DOI]](https://doi.org/10.1007/s44382-026-00045-0)
 
 * **Schmälzle, R.**, Jahn, N. T., & Bente, G. M. (2026). **Charting the silent signals of social gaze: A study of eye contact in face-to-face conversations.** *Communication Quarterly, 74(3), 247–263.* [[CODE]](https://osf.io/mvpf5/) [[DOI]](https://doi.org/10.1080/01463373.2026.2656429)
 
